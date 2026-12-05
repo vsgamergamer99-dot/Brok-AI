@@ -1,0 +1,9 @@
+{
+  "name": "BROK AI",
+  "description": "Powerful Claude-style AI assistant powered by official Gemini API with step-by-step reasoning, coding intelligence, Hindi/Hinglish speech, and image generation.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
